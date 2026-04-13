@@ -1,3 +1,5 @@
+import stakeLogo from "../assets/stake-logo-white-square.png";
+
 export const CASINO_OFFERS = [
   {
     id: "stake",
@@ -12,7 +14,7 @@ export const CASINO_OFFERS = [
     license: "уточнить у оператора",
     wager: "",
     refUrl: "https://stake3061.com/?c=kdKFgCwf",
-    image: "./assets/stake-logo-white-square.png",
+    image: stakeLogo,
     alt: "Логотип Stake",
     badges: ["Реф-ссылка активна", "Casino + Sports", "18+"],
     placeholder: false,
