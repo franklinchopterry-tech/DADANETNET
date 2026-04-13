@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Партнерская витрина 18+ с реферальными переходами, ограничениями региона и ответственным подходом к игре."
+    />
+    <meta name="theme-color" content="#070707" />
+    <title>DADANETNET 18+ | Casino Affiliate</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <dialog class="age-dialog" id="ageDialog" aria-labelledby="ageTitle">
+      <div class="age-dialog__mark">18+</div>
+      <h2 id="ageTitle">Подтвердите возраст</h2>
+      <p>
+        Материалы предназначены только для совершеннолетних. Продолжая, вы
+        подтверждаете, что вам есть 18 лет и азартные игры разрешены в вашем
+        регионе.
+      </p>
+      <div class="age-dialog__actions">
+        <button class="button button--primary" id="confirmAge" type="button">
+          Мне есть 18
+        </button>
+        <button class="button button--quiet" id="leaveSite" type="button">
+          Уйти
+        </button>
+      </div>
+    </dialog>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="DADANETNET">
+        <span class="brand__mark">DN</span>
+        <span>DADANETNET</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#offers">Офферы</a>
+        <a href="#compare">Сравнение</a>
+        <a href="#limits">Лимиты</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="header-cta" href="#offers">Stake</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <span class="neon-ray neon-ray--one" aria-hidden="true"></span>
+        <span class="neon-ray neon-ray--two" aria-hidden="true"></span>
+        <span class="neon-ray neon-ray--three" aria-hidden="true"></span>
+        <div class="hero__content">
+          <p class="eyebrow">18+ | casino affiliate</p>
+          <h1 id="heroTitle">Сначала условия, потом депозит</h1>
+          <p class="hero__lead">
+            Stake уже доступен. Новые площадки появятся только после добавления
+            реального баннера, ссылки и базовых правил.
+          </p>
+          <div class="hero__actions" aria-label="Главные действия">
+            <a class="button button--primary" href="#offers">Открыть оффер</a>
+            <a class="button button--secondary" href="#limits">Задать лимит</a>
+          </div>
+        </div>
+        <aside class="hero-strip" aria-label="Короткая сводка">
+          <span><b class="mini-icon">01</b>1 оффер активен</span>
+          <span><b class="mini-icon">03</b>3 места в работе</span>
+          <span><b class="mini-icon">18</b>18+ и лимиты</span>
+        </aside>
+      </section>
+
+      <section class="section section--intro" aria-labelledby="introTitle">
+        <div class="section__inner intro-grid">
+          <div>
+            <p class="eyebrow">без фейковых мест</p>
+            <h2 id="introTitle">Пустые слоты остаются пустыми</h2>
+          </div>
+          <p>
+            Пока нет реального баннера и реферальной ссылки, карточка не
+            притворяется готовым казино. Это проще масштабировать и честнее для
+            посетителя.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="offers" aria-labelledby="offersTitle">
+        <div class="section__inner">
+          <div class="section-heading">
+            <p class="eyebrow">офферы</p>
+            <h2 id="offersTitle">Активный оффер и свободные места</h2>
+            <p>
+              Первый переход ведёт на Stake. Остальные карточки готовы под новые
+              казино, live-игры или sportsbook.
+            </p>
+          </div>
+
+          <div class="offer-grid" id="offerGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section--surface" id="compare" aria-labelledby="compareTitle">
+        <div class="section__inner">
+          <div class="section-heading">
+            <p class="eyebrow">условия</p>
+            <h2 id="compareTitle">Только активные офферы</h2>
+            <p>
+              Сравнение заполнится по мере добавления реальных партнёрских
+              материалов.
+            </p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Площадка</th>
+                  <th>Рейтинг</th>
+                  <th>Бонус</th>
+                  <th>Мин. депозит</th>
+                  <th>Выплаты</th>
+                  <th>Лимиты</th>
+                </tr>
+              </thead>
+              <tbody id="compareBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="limits" aria-labelledby="limitsTitle">
+        <div class="section__inner limit-layout">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">контроль</p>
+            <h2 id="limitsTitle">Лимит до первого депозита</h2>
+            <p>
+              Укажите развлекательный бюджет на месяц. Калькулятор предложит
+              осторожный игровой лимит и напомнит о паузах.
+            </p>
+          </div>
+
+          <form class="limit-tool" id="limitForm">
+            <label for="budget">Бюджет на развлечения в месяц</label>
+            <div class="limit-tool__row">
+              <input
+                id="budget"
+                name="budget"
+                type="number"
+                min="0"
+                inputmode="numeric"
+                placeholder="Например, 20000"
+              />
+              <button class="button button--primary" type="submit">Рассчитать</button>
+            </div>
+            <output class="limit-result" id="limitResult" for="budget">
+              Введите сумму, чтобы увидеть ориентир.
+            </output>
+            <p class="limit-note">
+              Не используйте деньги на аренду, кредиты, еду, лечение или
+              обязательные платежи.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section--responsible" aria-labelledby="safeTitle">
+        <div class="section__inner responsible-grid">
+          <div>
+            <p class="eyebrow">ответственная игра</p>
+            <h2 id="safeTitle">Пауза важнее бонуса</h2>
+          </div>
+          <ul class="safe-list">
+            <li><span class="safe-icon">₽</span>Играйте только на деньги, которые готовы потерять.</li>
+            <li><span class="safe-icon">MAX</span>Ставьте дневной и месячный лимит до регистрации.</li>
+            <li><span class="safe-icon">!</span>Не пытайтесь отыграться после проигрыша.</li>
+            <li><span class="safe-icon">OFF</span>Используйте самоисключение, если игра мешает жизни.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faqTitle">
+        <div class="section__inner">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faqTitle">Частые вопросы</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Что такое реферальная ссылка?</summary>
+              <p>
+                Это партнерская ссылка. При переходе оператор может начислить
+                вознаграждение владельцу сайта без изменения условий для игрока.
+              </p>
+            </details>
+            <details>
+              <summary>Почему важно читать условия бонуса?</summary>
+              <p>
+                У бонусов есть вейджер, сроки, лимиты ставок и список игр. Эти
+                правила влияют на то, можно ли вывести бонусные средства.
+              </p>
+            </details>
+            <details>
+              <summary>Можно ли играть из любого региона?</summary>
+              <p>
+                Нет. Перед регистрацией проверьте местные законы, возрастные
+                ограничения и правила конкретного оператора.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>
+          DADANETNET, 18+. Азартные игры связаны с финансовым риском. Материалы
+          не являются финансовой рекомендацией.
+        </p>
+        <p>
+          Фото: Unsplash. Партнерские ссылки помечаются атрибутом sponsored.
+        </p>
+      </div>
+    </footer>
+
+    <section class="assistant-widget" id="assistantWidget" aria-label="AI ассистент DADANETNET">
+      <button class="assistant-launcher" id="assistantToggle" type="button" aria-expanded="false">
+        <span class="assistant-launcher__mark">AI</span>
+        <span>Ассистент</span>
+      </button>
+
+      <div class="assistant-panel" id="assistantPanel" hidden>
+        <div class="assistant-panel__header">
+          <div>
+            <p class="assistant-panel__eyebrow">voice assistant</p>
+            <h2>DADA Стример</h2>
+          </div>
+          <button class="assistant-close" id="assistantClose" type="button" aria-label="Закрыть ассистента">
+            X
+          </button>
+        </div>
+
+        <div class="assistant-log" id="assistantLog" aria-live="polite">
+          <div class="assistant-message assistant-message--bot">
+            <strong>ДАРОВА БОРОВЫ!</strong>
+            <p>Пиши вопрос, я отвечу голосом. 18+, играем только головой.</p>
+          </div>
+        </div>
+
+        <form class="assistant-form" id="assistantForm">
+          <label class="sr-only" for="assistantInput">Сообщение ассистенту</label>
+          <input
+            id="assistantInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Напиши ассистенту..."
+          />
+          <button class="button button--primary" type="submit">Сказать</button>
+        </form>
+
+        <div class="assistant-tools">
+          <button class="assistant-tool" id="assistantStop" type="button">Стоп голос</button>
+          <span>Голос: 0a690dbeb3984a9f88cd39353880775f</span>
+        </div>
+      </div>
+    </section>
+
+    <script src="./data/offers.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
