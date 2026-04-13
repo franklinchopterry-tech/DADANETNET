@@ -1,5 +1,7 @@
+import { CASINO_OFFERS } from "./data/offers.js";
+
 (function () {
-  const offers = Array.isArray(window.CASINO_OFFERS) ? window.CASINO_OFFERS : [];
+  const offers = Array.isArray(CASINO_OFFERS) ? CASINO_OFFERS : [];
   const activeOffers = offers.filter((offer) => !offer.placeholder);
   const offerGrid = document.querySelector("#offerGrid");
   const compareBody = document.querySelector("#compareBody");

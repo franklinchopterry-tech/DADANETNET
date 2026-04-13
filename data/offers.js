@@ -1,4 +1,4 @@
-window.CASINO_OFFERS = [
+export const CASINO_OFFERS = [
   {
     id: "stake",
     name: "Stake",
